@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">pekabanjir</string>
+    <string name="web_client_id">259221163448-iur6d2g5qqatu27cb8eav45lqknm3f0f.apps.googleusercontent.com</string>
+    <string name="lokasi">Lokasi</string>
+    <string name="rumbai_pekanbaru">Rumbai,Pekanbaru</string>
+    <string name="terjadi_banjir_di_panam_dikarenakan">Terjadi banjir di panam dikarenakan . . .</string>
+    <string name="evakuasi">Evakuasi</string>
+</resources>

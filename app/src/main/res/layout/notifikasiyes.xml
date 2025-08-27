@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <ImageView
+        android:id="@+id/notif"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/notifikasi_yes" />
+
+    <TextView
+        android:id="@+id/teks1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/notif"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:text="Wah Aman!!!"
+        android:textSize="40sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/teks2"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/teks1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:text="hasil prediksi kamu banjir, segera peringati warga dengan"
+        android:textAlignment="center"
+        android:textSize="20dp" />
+
+    <TextView
+        android:id="@+id/to_kelola_prediksi"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/teks2"
+        android:layout_centerHorizontal="true"
+        android:text="klik disini"
+        android:textAlignment="center"
+        android:textColor="@color/custom"
+        android:textSize="20dp" />
+
+
+    <Button
+        android:id="@+id/btn_prediksi_lagi_yes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/to_kelola_prediksi"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:width="200dp"
+        android:background="@drawable/btn1"
+        android:backgroundTint="@color/custom"
+        android:text="Prediksi Lagi" />
+
+
+
+    <ImageView
+        android:id="@+id/to_home"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"
+        android:src="@drawable/home_use" />
+
+
+</RelativeLayout>

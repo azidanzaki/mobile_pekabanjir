@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <TextView
+        android:id="@+id/judul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:text="Edit Laporan Banjir"
+        android:textSize="25dp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/back_to_first"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="40dp"
+        android:src="@drawable/baseline_arrow_back_ios_new_24" />
+
+
+    <TextView
+        android:id="@+id/textjudul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingLeft="20dp"
+        android:layout_below="@+id/judul"
+        android:layout_marginTop="70dp"
+        android:text="Judul Laporan Banjir"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/judul_laporan"
+        android:layout_width="350dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/textjudul"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/box"
+        android:hint="Masukkan Judul Laporan"
+        android:layout_centerHorizontal="true"
+        android:paddingLeft="30dp" />
+
+
+    <TextView
+        android:id="@+id/textdate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingLeft="20dp"
+        android:layout_below="@+id/judul_laporan"
+        android:layout_marginTop="40dp"
+        android:text="Waktu Kejadian"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/date"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_below="@+id/textdate"
+        android:layout_centerHorizontal="true"
+        android:gravity="center_horizontal">
+
+        <EditText
+            android:id="@+id/tanggal_laporan"
+            android:layout_width="100dp"
+            android:layout_height="50dp"
+            android:background="@drawable/box"
+            android:hint="Tanggal"
+            android:gravity="center"/>
+
+        <EditText
+            android:id="@+id/bulan_laporan"
+            android:layout_width="100dp"
+            android:layout_height="50dp"
+            android:layout_below="@id/textdate"
+            android:background="@drawable/box"
+            android:hint="Bulan"
+            android:gravity="center"
+            android:layout_marginStart="25dp"/>
+
+        <EditText
+            android:id="@+id/tahun_laporan"
+            android:layout_width="100dp"
+            android:layout_height="50dp"
+            android:background="@drawable/box"
+            android:hint="Tahun"
+            android:gravity="center"
+            android:layout_marginStart="25dp"/>
+
+
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/deskripsi_laporan_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingLeft="20dp"
+        android:layout_below="@+id/date"
+        android:layout_marginTop="40dp"
+        android:text="Deskripsi Laporan"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:layout_centerHorizontal="true"
+        android:id="@+id/deskripsi_laporan"
+        android:layout_width="350dp"
+        android:layout_height="150dp"
+        android:layout_below="@id/deskripsi_laporan_text"
+        android:layout_centerVertical="true"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/box"
+        android:hint="Masukkan deskripsi laporan"
+        android:paddingStart="30dp"
+        android:paddingEnd="30dp"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/deskripsi_laporan"
+        android:layout_marginTop="15dp"
+        android:layout_centerHorizontal="true">
+
+        <Button
+            android:id="@+id/btn_update"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/custom"
+            android:text="update" />
+
+        <Button
+            android:id="@+id/btn_batal"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:backgroundTint="@color/btn"
+            android:text="Batal" />
+    </LinearLayout>
+
+
+</RelativeLayout>
+

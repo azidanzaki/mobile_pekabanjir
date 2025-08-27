@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "259221163448",
+    "firebase_url": "https://pekabanjir-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pekabanjir",
+    "storage_bucket": "pekabanjir.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:259221163448:android:1c5aedb5607a86b56ad34d",
+        "android_client_info": {
+          "package_name": "com.example.pekabanjir"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "259221163448-tu22e10n1fo2qjoaack8vltdqhns96gb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.pekabanjir",
+            "certificate_hash": "3132bd5c325fae1db22b9c95441ab3941b29dfa7"
+          }
+        },
+        {
+          "client_id": "259221163448-iur6d2g5qqatu27cb8eav45lqknm3f0f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAOnI0VzTX5v5tsZlQ5x5hTdYbPKY_Mzw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "259221163448-7stvnnhg8cv6g80ghbmn6c25nh4rismn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

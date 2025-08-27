@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Pekabanjir"
+        tools:targetApi="31">
+        <activity android:name=".Berita" />
+        <activity android:name=".BeritaAdmin" />
+        <activity android:name=".PrediksiYes" />
+        <activity android:name=".PrediksiNo" />
+        <activity android:name=".Dashboard" />
+        <activity android:name=".DashboardAdmin" />
+        <activity android:name=".DetailBanjir" />
+        <activity android:name=".Evakuasi" />
+        <activity android:name=".Mitigasi" />
+        <activity android:name=".Lapor" />
+        <activity
+            android:name=".LandingPage"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".Login" />
+        <activity android:name=".Welcome" />
+        <activity android:name=".MitigasiEvakuasi" />
+        <activity android:name=".Prediksi" />
+        <activity android:name=".Register" />
+        <activity android:name=".TambahLaporan" />
+        <activity android:name=".TambahBerita" />
+        <activity android:name=".EditLaporan" />
+        <activity android:name=".EditBerita" />
+    </application>
+
+</manifest>

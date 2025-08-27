@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:id="@+id/back_to_first"
+        android:contentDescription="Logo"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/back_to_first"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        android:text="Login"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:id="@+id/text1_login"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@id/text1_login"
+        android:padding="10dp"
+        android:layout_marginTop="50dp"
+        android:id="@+id/lnr_layout1">
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/buttonshape"
+            android:hint="Username"
+            android:paddingLeft="20dp"
+            android:backgroundTint="@color/white"
+            android:id="@+id/username"
+            android:textColor="@color/black"/>
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/buttonshape"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:paddingLeft="20dp"
+            android:layout_marginTop="20px"
+            android:backgroundTint="@color/white"
+            android:id="@+id/password"
+            android:textColor="@color/black"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Belum Punya Akun?"
+        android:layout_below="@id/btn_login"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/Lp_pswd"
+        android:layout_marginTop="20dp"/>
+
+    <LinearLayout
+        android:id="@+id/linearlayout2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/Lp_pswd"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"/>
+        <TextView
+            android:id="@+id/text_to_register"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:textColor="@color/custom"
+            android:text="Registrasi Disini"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_login"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Login"
+        android:layout_below="@+id/lnr_layout1"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="@color/custom"
+        android:width="300dp"
+        android:layout_centerHorizontal="true"/>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:text="Atau"
+        android:layout_marginTop="90dp"
+        android:layout_below="@id/btn_login"
+        android:layout_centerHorizontal="true"/>
+
+
+
+    <LinearLayout
+        android:id="@+id/btn_google"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/linearlayout2"
+        android:layout_marginTop="60dp"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/animasi_gradient"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="10dp">
+        <!-- Google Logo -->
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/google"
+            android:layout_marginEnd="10dp" />
+
+        <!-- Button Text -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Login dengan Google"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:gravity="center" />
+    </LinearLayout>
+
+</RelativeLayout>

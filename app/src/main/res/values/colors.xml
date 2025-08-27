@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="custom">#32ADE6</color>
+    <color name="custom2">#55BBAF</color>
+    <color name="abu2">	#808080</color>
+    <color name="blue">#007AFF</color>
+    <color name="blue2">#32ADE6</color>
+    <color name="box">#E2E8F0</color>
+    <color name="btn">#FA5555</color>
+</resources>
